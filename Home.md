@@ -9,3 +9,9 @@ Welcome to the Rep-Lab1 wiki!
 | `Concept` | Обяснява <ins>теоритична</ins> концепция | Какво е GitHub Wiki |
 | `Task` | Предоставя _основни_ инструкции | Създаване на хранилище |
 | `Reference` | Предоставя **допълнителна** информация | Списък с използвана литература |
+
+## 2. Използвана литература
+
+1. Lui, X., 'Modern Software Documentation Frameworks', IEEE Xplore, 2024.
+2. Chacon, S., Straub, B., 'Pro Git', Apress, 2014.
+3. GitHub Inc., 'Documenting your project with wikis', GitHub Official Documentation, 2026.
