@@ -50,7 +50,7 @@ $$x_{1,2} = \frac{-b \pm \sqrt{D}}{2a}$$
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://www.youtube.com/watch?v=Z-vZuBX0Cmk" style="width:100%;">
+         <img src="https://www.youtube.com/watch?v=Z-vZuBX0Cmk/0.jpg" style="width:100%;">
       </a>
 </div>
 
