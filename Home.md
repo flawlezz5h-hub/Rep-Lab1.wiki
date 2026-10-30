@@ -9,7 +9,7 @@ Welcome to the Rep-Lab1 wiki!
 
 [Официална документация на GitHub](https://docs.github.com)
 
-[За повече информация:](mailto:v.iv@eu.bg)
+[За повече информация:v.iv@eu.bg](mailto:v.iv@eu.bg)
 
 # Тема: Документиране в GitHub Wiki
 ## 1. Въведение и първоначални настройки
