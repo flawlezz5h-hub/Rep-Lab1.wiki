@@ -31,3 +31,6 @@ Welcome to the Rep-Lab1 wiki!
 ### Съдържание
 - [1. Въведение](#1-въведение)
 - [2. Използвана литература](#2-използвана-литература)
+
+[Видео в YouTube](https://youtu.be/a9u2yZvsqHA?si=JQX0BGUkLFfcVHod)
+
