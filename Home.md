@@ -49,8 +49,8 @@ $$x_{1,2} = \frac{-b \pm \sqrt{D}}{2a}$$
 [Видео в YouTube](https://youtu.be/a9u2yZvsqHA?si=JQX0BGUkLFfcVHod)
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://www.youtube.com/watch?v=Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      <a href="https://youtu.be/a9u2yZvsqHA?si=JQX0BGUkLFfcVHod">
+         <img src="https://youtu.be/a9u2yZvsqHA?si=JQX0BGUkLFfcVHod" style="width:100%;">
       </a>
 </div>
 
