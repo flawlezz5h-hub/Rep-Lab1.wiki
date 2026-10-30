@@ -22,6 +22,15 @@ Welcome to the Rep-Lab1 wiki!
 | `Task` | Предоставя _основни_ инструкции | Създаване на хранилище |
 | `Reference` | Предоставя **допълнителна** информация | Списък с използвана литература |
 
+
+## 2. Използвана литература
+
+1. Lui, X., 'Modern Software Documentation Frameworks', IEEE Xplore, 2024.
+2. Chacon, S., Straub, B., 'Pro Git', Apress, 2014.
+3. GitHub Inc., 'Documenting your project with wikis', GitHub Official Documentation, 2026.
+
+## 3. Математически формули
+
 Дадено е квадратното уравнение:
 $$ax^2 + bx + c = 0$$
 
@@ -31,15 +40,10 @@ $$D = b^2 - 4ac$$
 2. Намиране на корените $x_1$ и $x_2$:
 $$x_{1,2} = \frac{-b \pm \sqrt{D}}{2a}$$
 
-## 2. Използвана литература
-
-1. Lui, X., 'Modern Software Documentation Frameworks', IEEE Xplore, 2024.
-2. Chacon, S., Straub, B., 'Pro Git', Apress, 2014.
-3. GitHub Inc., 'Documenting your project with wikis', GitHub Official Documentation, 2026.
-
 ### Съдържание
 - [1. Въведение](#1-въведение)
 - [2. Използвана литература](#2-използвана-литература)
+- [3. Математически формули](#3-математически-формули)
 
 [Видео в YouTube](https://youtu.be/a9u2yZvsqHA?si=JQX0BGUkLFfcVHod)
 
