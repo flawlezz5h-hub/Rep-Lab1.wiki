@@ -12,7 +12,7 @@ Welcome to the Rep-Lab1 wiki!
 [За повече информация](mailto:v.iv@eu.bg)
 
 # Тема: Документиране в GitHub Wiki
-## 1. Въведение и първоначални настройки
+## 1. Въведение
 Този параграф съдържа **удебелен текст** за важни термини, *наклонен текст* за акцентиране, <u>подчертан текст</u> за специфични елементи и ***<u>комбинация от трите</u>***.
 
 Таблица 1:
@@ -27,3 +27,7 @@ Welcome to the Rep-Lab1 wiki!
 1. Lui, X., 'Modern Software Documentation Frameworks', IEEE Xplore, 2024.
 2. Chacon, S., Straub, B., 'Pro Git', Apress, 2014.
 3. GitHub Inc., 'Documenting your project with wikis', GitHub Official Documentation, 2026.
+
+### Съдържание
+- [1. Въведение](#1-въведение)
+- [2. Използвана литература](#2-използвана-литература)
